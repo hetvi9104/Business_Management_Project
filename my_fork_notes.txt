@@ -1,0 +1,3 @@
+I chose this repository to understand how GitHub repositories work.
+It provides a simple example for learning forking and version control.
+I want to explore how developers collaborate using GitHub.
